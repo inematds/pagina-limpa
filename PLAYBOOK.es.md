@@ -3,9 +3,9 @@
 Vas a crear un lector de páginas públicas que le entrega a tu IA el texto principal junto con su fuente. El modo local funciona en tu computadora con conexión a internet y sin una cuenta de pago. El 20/12/2026 se verificó el kit en Linux con Python 3.12.
 
 ```text
-URL pública → regras do site → HTML → seleção e limpeza → Markdown e metadados
+URL pública → reglas del sitio → HTML → selección y limpieza → Markdown y metadatos
                                                 ↓
-                                          CLI, cache ou MCP
+                                          CLI, caché o MCP
 ```
 
 ## Estructura

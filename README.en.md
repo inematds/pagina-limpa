@@ -61,4 +61,4 @@ With `FIRECRAWL_API_KEY` already set in your environment and permission to use t
 
 The local kit checks the site’s `robots.txt` at each network destination and rejects private destinations or unavailable responses. The response body must be HTML. Pages that rely on JavaScript, require a login, or require manual content selection may return partial text or an error. The tool uses heuristics to extract the main text. Check any passages you plan to quote against the original source.
 
-Free to use online at [inema.club](https://inema.club).
+Guide and kit free at [inema.club](https://inema.club).
