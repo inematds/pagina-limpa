@@ -53,7 +53,7 @@ Abra uma nova sessão do seu agente e peça a ferramenta `pagina_limpa` com `htt
 
 ### Bancada e Firecrawl
 
-O [relatório de 20/12/2026](bancada/RELATORIO.md) compara HTML e Markdown com o mesmo contador, inclui tempos e mostra quais trechos esperados ficaram. Para repetir em um ambiente de testes, instale `tiktoken` na venv e execute `.venv/bin/python -m bancada.medir`. O contador é uma dependência exclusiva da bancada.
+O [relatório de 20/12/2026](bancada/RELATORIO.md) compara HTML e Markdown com o mesmo contador, inclui tempos e mostra quais trechos esperados ficaram. Para repetir em um ambiente de testes, instale `tiktoken` na venv e execute `.venv/bin/python -m bancada.medir --saida bancada/minha-rodada.json`. O contador é uma dependência exclusiva da bancada.
 
 Com a chave `FIRECRAWL_API_KEY` já no ambiente e autorização para usar o serviço, o adaptador testado pelo INEMA em 20/12/2026 pode ser chamado com `.venv/bin/python -m pagina_limpa --motor firecrawl https://example.com/`. A opção envia a URL ao Firecrawl. O relatório explica o teste e seus limites. A [implantação própria com Docker](https://docs.firecrawl.dev/contributing/self-host) está documentada pelo fornecedor e ficou fora da bancada.
 

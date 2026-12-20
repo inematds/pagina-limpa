@@ -17,7 +17,7 @@ def normal(text):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--firecrawl", action="store_true")
-    p.add_argument("--saida", type=Path, default=Path("bancada/resultado.json"))
+    p.add_argument("--saida", type=Path, default=Path("bancada/minha-rodada.json"))
     args = p.parse_args()
     spec = json.loads(Path(__file__).with_name("paginas.json").read_text())
     if not 0 < len(spec) <= 15:

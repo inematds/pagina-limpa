@@ -53,7 +53,7 @@ Open a new agent session and ask your agent to call `pagina_limpa` with `https:/
 
 ### Benchmark and Firecrawl
 
-The [December 20, 2026 report](bancada/RELATORIO.md) compares HTML and Markdown using the same token counter, reports timings, and shows which expected passages the tool retained. To repeat the benchmark in a test environment, install `tiktoken` in the virtual environment and run `.venv/bin/python -m bancada.medir`. Only the benchmark requires the token counter.
+The [December 20, 2026 report](bancada/RELATORIO.md) compares HTML and Markdown using the same token counter, reports timings, and shows which expected passages the tool retained. To repeat the benchmark in a test environment, install `tiktoken` in the virtual environment and run `.venv/bin/python -m bancada.medir --saida bancada/minha-rodada.json`. Only the benchmark requires the token counter.
 
 With `FIRECRAWL_API_KEY` already set in your environment and permission to use the service, you can run the adapter INEMA tested on December 20, 2026, with `.venv/bin/python -m pagina_limpa --motor firecrawl https://example.com/`. This option sends the URL to Firecrawl. The report describes the test and its limits. Firecrawl documents [self-hosting with Docker](https://docs.firecrawl.dev/contributing/self-host), which was outside the scope of the benchmark.
 

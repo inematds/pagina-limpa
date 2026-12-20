@@ -53,7 +53,7 @@ Abre una sesión nueva de tu agente y pídele que use la herramienta `pagina_lim
 
 ### Banco de pruebas y Firecrawl
 
-El [informe del 20/12/2026](bancada/RELATORIO.md) compara HTML y Markdown con el mismo contador, incluye los tiempos y muestra cuáles de los fragmentos esperados se conservaron. Para repetir la prueba en un entorno de pruebas, instala `tiktoken` en el entorno virtual y ejecuta `.venv/bin/python -m bancada.medir`. El contador solo se utiliza en el banco de pruebas.
+El [informe del 20/12/2026](bancada/RELATORIO.md) compara HTML y Markdown con el mismo contador, incluye los tiempos y muestra cuáles de los fragmentos esperados se conservaron. Para repetir la prueba en un entorno de pruebas, instala `tiktoken` en el entorno virtual y ejecuta `.venv/bin/python -m bancada.medir --saida bancada/minha-rodada.json`. El contador solo se utiliza en el banco de pruebas.
 
 Con la clave `FIRECRAWL_API_KEY` ya configurada en el entorno y autorización para usar el servicio, puedes invocar el adaptador que INEMA probó el 20/12/2026 con `.venv/bin/python -m pagina_limpa --motor firecrawl https://example.com/`. La opción envía la URL a Firecrawl. El informe explica la prueba y sus límites. El proveedor documenta el [despliegue en infraestructura propia con Docker](https://docs.firecrawl.dev/contributing/self-host), que quedó fuera de las pruebas.
 

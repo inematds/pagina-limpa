@@ -2,13 +2,13 @@
 
 Medido nesta máquina com 15 páginas públicas. A contagem é de tokens `cl100k_base`, com o mesmo contador para o HTML e para os dois resultados em Markdown. O HTML contém marcação e elementos auxiliares. A queda de tokens mede a diferença de tamanho entre representações, sem estimar o custo de uma IA específica.
 
-| Motor | Tokens no resultado | Trecho esperado presente | Mediana por página |
+| Motor | Tokens no resultado | Trecho esperado encontrado | Mediana por página |
 |---|---:|---:|---:|
 | HTML local antes da limpeza | 477.914 | — | — |
 | Página Limpa | 99.397 | 12/15 | 549 ms |
 | Firecrawl v2 | 129.154 | 12/15 | 1.158 ms |
 
-O modo local produziu cerca de 79% menos tokens que o HTML recebido. O tempo inclui rede, verificação de robots.txt e processamento. O local foi medido sem cache. O Firecrawl operou com o cache padrão do serviço e as rodadas ocorreram em janelas diferentes. Um trecho esperado escolhido previamente por URL sinaliza preservação pontual, sem avaliar o documento inteiro. As três ausências foram compartilhadas entre os motores. O [JSON integral](resultado.json) contém o trecho de cada URL e os tempos observados.
+O modo local produziu cerca de 79% menos tokens que o HTML recebido. O tempo inclui rede, verificação de robots.txt e processamento. O local foi medido sem cache. O Firecrawl operou com o cache padrão do serviço e as rodadas ocorreram em janelas diferentes. Um trecho esperado escolhido previamente por URL sinaliza preservação pontual, sem avaliar o documento inteiro. Na conferência adicional do HTML original, faltavam as três frases escolhidas para Python, Git e SQLite. Essas sondas são inválidas para medir perda durante a extração. Nas 12 páginas com trechos utilizáveis, o trecho apareceu em ambas as saídas. O [JSON integral](resultado.json) contém o trecho de cada URL e os tempos observados.
 
 A conta mostrou 1.498 → 1.482 créditos restantes no mesmo período, queda de 16 créditos. Foram 18 tentativas de `POST /v2/scrape`, duas delas com HTTP 429, e 10 consultas de saldo. Entre as coletas válidas está uma URL que devolveu HTTP 404 ao leitor local e retornou Markdown sem o trecho ao Firecrawl. Ela ficou fora da amostra final. Uma substituta devolveu 403 no robots.txt e não foi enviada ao Firecrawl. A página de licença da Creative Commons completou a amostra. Os créditos aparecem no saldo agregado da conta. O teste não conferiu cobrança em dinheiro.
 
