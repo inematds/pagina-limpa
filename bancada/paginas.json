@@ -1,0 +1,17 @@
+[
+  ["https://example.com/", "This domain is for use in documentation examples"],
+  ["https://www.iana.org/domains/reserved", "maintained for documentation purposes"],
+  ["https://docs.python.org/3/library/html.parser.html", "parsing HTML"],
+  ["https://peps.python.org/pep-0020/", "Beautiful is better than ugly"],
+  ["https://www.rfc-editor.org/rfc/rfc9309.html", "Robots Exclusion Protocol"],
+  ["https://www.w3.org/TR/WCAG22/", "Web Content Accessibility Guidelines"],
+  ["https://curl.se/docs/faq.html", "Frequently Asked Questions"],
+  ["https://git-scm.com/about", "distributed version control system"],
+  ["https://www.sqlite.org/about.html", "small, fast, self-contained"],
+  ["https://www.gnu.org/licenses/mit-license.html", "MIT License"],
+  ["https://en.wikipedia.org/wiki/Markdown", "lightweight markup language"],
+  ["https://www.gutenberg.org/about/", "Project Gutenberg"],
+  ["https://www.nasa.gov/mission/artemis-ii/", "Artemis II"],
+  ["https://www.postgresql.org/about/", "open source object-relational database system"],
+  ["https://www.w3.org/Provider/Style/URI", "Cool URIs don't change"]
+]
