@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-20T01:17:53.109618-03:00",
+  "encoding": "cl100k_base",
+  "firecrawl": true,
+  "rows": [
+    {
+      "url": "https://example.com/",
+      "phrase": "This domain is for use in documentation examples",
+      "local": {
+        "ms": 344.69,
+        "raw_tokens": 151,
+        "tokens": 28,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 1202.8,
+        "tokens": 341,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://www.iana.org/domains/reserved",
+      "phrase": "maintained for documentation purposes",
+      "local": {
+        "ms": 349.17,
+        "raw_tokens": 2700,
+        "tokens": 657,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 791.48,
+        "tokens": 661,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://docs.python.org/3/library/html.parser.html",
+      "phrase": "parsing HTML",
+      "local": {
+        "ms": 523.15,
+        "raw_tokens": 15595,
+        "tokens": 3333,
+        "marker": false
+      },
+      "firecrawl": {
+        "ms": 1038.85,
+        "tokens": 3108,
+        "marker": false
+      }
+    },
+    {
+      "url": "https://peps.python.org/pep-0020/",
+      "phrase": "Beautiful is better than ugly",
+      "local": {
+        "ms": 399.39,
+        "raw_tokens": 3120,
+        "tokens": 586,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 887.97,
+        "tokens": 586,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9309.html",
+      "phrase": "Robots Exclusion Protocol",
+      "local": {
+        "ms": 743.91,
+        "raw_tokens": 24992,
+        "tokens": 9384,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 1158.21,
+        "tokens": 7930,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "phrase": "Web Content Accessibility Guidelines",
+      "local": {
+        "ms": 631.06,
+        "raw_tokens": 142814,
+        "tokens": 44549,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 1609.04,
+        "tokens": 74510,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://curl.se/docs/faq.html",
+      "phrase": "Frequently Asked Questions",
+      "local": {
+        "ms": 1198.42,
+        "raw_tokens": 23836,
+        "tokens": 16637,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 3439.55,
+        "tokens": 16713,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://git-scm.com/about",
+      "phrase": "distributed version control system",
+      "local": {
+        "ms": 382.83,
+        "raw_tokens": 1926,
+        "tokens": 417,
+        "marker": false
+      },
+      "firecrawl": {
+        "ms": 809.25,
+        "tokens": 415,
+        "marker": false
+      }
+    },
+    {
+      "url": "https://www.sqlite.org/about.html",
+      "phrase": "small, fast, self-contained",
+      "local": {
+        "ms": 1709.38,
+        "raw_tokens": 2341,
+        "tokens": 1536,
+        "marker": false
+      },
+      "firecrawl": {
+        "ms": 1541.7,
+        "tokens": 1087,
+        "marker": false
+      }
+    },
+    {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "phrase": "Attribution 4.0 International",
+      "local": {
+        "ms": 367.69,
+        "raw_tokens": 8158,
+        "tokens": 635,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 864.73,
+        "tokens": 652,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Markdown",
+      "phrase": "lightweight markup language",
+      "local": {
+        "ms": 708.14,
+        "raw_tokens": 103618,
+        "tokens": 14693,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 1294.46,
+        "tokens": 13717,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://www.gutenberg.org/about/",
+      "phrase": "Project Gutenberg",
+      "local": {
+        "ms": 396.45,
+        "raw_tokens": 2201,
+        "tokens": 302,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 1357.23,
+        "tokens": 290,
+        "marker": true
+      },
+      "firecrawl_initial": {
+        "error": "Firecrawl HTTP 429"
+      },
+      "firecrawl_retry": {
+        "error": "Firecrawl HTTP 429"
+      }
+    },
+    {
+      "url": "https://www.nasa.gov/mission/artemis-ii/",
+      "phrase": "Artemis II",
+      "local": {
+        "ms": 715.92,
+        "raw_tokens": 137415,
+        "tokens": 791,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 988.8,
+        "tokens": 2987,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://www.postgresql.org/about/",
+      "phrase": "open source object-relational database system",
+      "local": {
+        "ms": 1826.7,
+        "raw_tokens": 4223,
+        "tokens": 1975,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 1454.73,
+        "tokens": 1959,
+        "marker": true
+      }
+    },
+    {
+      "url": "https://www.w3.org/Provider/Style/URI",
+      "phrase": "Cool URIs don't change",
+      "local": {
+        "ms": 549.36,
+        "raw_tokens": 4824,
+        "tokens": 3874,
+        "marker": true
+      },
+      "firecrawl": {
+        "ms": 954.86,
+        "tokens": 4198,
+        "marker": true
+      }
+    }
+  ],
+  "credits_before": {
+    "remainingCredits": 1498,
+    "planCredits": 1000
+  },
+  "credits_after": {
+    "remainingCredits": 1488,
+    "planCredits": 1000
+  },
+  "credits_resume_before": {
+    "remainingCredits": 1488,
+    "planCredits": 1000
+  },
+  "credits_resume_after": {
+    "remainingCredits": 1488,
+    "planCredits": 1000
+  },
+  "credits_final_before": {
+    "remainingCredits": 1488,
+    "planCredits": 1000
+  },
+  "credits_final_after": {
+    "remainingCredits": 1484,
+    "planCredits": 1000
+  },
+  "local_final_date": "2026-12-20T01:21:18.887514-03:00",
+  "credits_supplement_before": {
+    "remainingCredits": 1484,
+    "planCredits": 1000
+  },
+  "excluded_404": {
+    "url": "https://www.gnu.org/licenses/mit-license.html",
+    "phrase": "MIT License",
+    "local": {
+      "error": "Página retornou HTTP 404."
+    },
+    "firecrawl": {
+      "ms": 1771.14,
+      "tokens": 278,
+      "marker": false
+    }
+  },
+  "credits_supplement_after": {
+    "remainingCredits": 1483,
+    "planCredits": 1000
+  },
+  "excluded_robots": {
+    "url": "https://opensource.org/license/mit",
+    "phrase": "Permission is hereby granted, free of charge",
+    "local": {
+      "error": "robots.txt indisponível (HTTP 403)."
+    },
+    "firecrawl": {
+      "error": "robots.txt indisponível (HTTP 403)."
+    }
+  },
+  "credits_replacement_before": {
+    "remainingCredits": 1483,
+    "planCredits": 1000
+  },
+  "credits_replacement_after": {
+    "remainingCredits": 1482,
+    "planCredits": 1000
+  }
+}

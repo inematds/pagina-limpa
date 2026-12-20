@@ -7,8 +7,8 @@ from unittest.mock import patch
 
 from pagina_limpa import extrair, pagina_limpa
 from pagina_limpa.firecrawl import raspar
-from pagina_limpa.mcp import handle, main
-from pagina_limpa.rede import destino, verificar_robots
+from pagina_limpa.mcp import main
+from pagina_limpa.rede import destino, robots_permite, verificar_robots
 
 HTML = """<title>Relatório</title><meta name=author content="Ana">
 <nav>Menu</nav><main><h1>Exemplo</h1><div class=cookie-banner>Cookies</div>
@@ -46,6 +46,12 @@ class KitTests(unittest.TestCase):
         fetch.return_value = ("", 503, b"", {})
         with self.assertRaisesRegex(ValueError, "503"):
             verificar_robots("https://example.com/")
+
+    def test_robots_especificidade_e_curinga(self):
+        rules = "User-agent: *\nDisallow: /\nUser-agent: PaginaLimpa\nDisallow: /*.pdf$\nAllow: /publico.pdf$"
+        self.assertTrue(robots_permite(rules, "https://example.com/publico.pdf"))
+        self.assertFalse(robots_permite(rules, "https://example.com/restrito.pdf"))
+        self.assertTrue(robots_permite(rules, "https://example.com/restrito.pdf?edit=1"))
 
     @patch("pagina_limpa.destino")
     @patch("pagina_limpa.coletar", return_value=(HTML, "https://example.com/"))

@@ -2,8 +2,8 @@
 import http.client
 import ipaddress
 import socket
-from urllib.parse import urljoin, urlsplit
-from urllib.robotparser import RobotFileParser
+import re
+from urllib.parse import quote, urljoin, urlsplit
 
 AGENT = "PaginaLimpa"
 LIMIT = 4 * 1024 * 1024
@@ -63,6 +63,63 @@ def ler(url, *, verificar=None, limite=LIMIT):
     raise ValueError("Excesso de redirecionamentos.")
 
 
+def robots_permite(text, url):
+    # Combina grupos do mesmo agente e prefere a regra mais específica.
+    groups = {}
+    agents, rules_started = [], False
+    for raw_line in text.splitlines():
+        field, _, value = raw_line.split("#", 1)[0].partition(":")
+        field, value = field.strip().lower(), value.strip()
+        if field == "user-agent" and value:
+            if rules_started:
+                agents, rules_started = [], False
+            agents.append(value.lower())
+            groups.setdefault(value.lower(), [])
+        elif field in {"allow", "disallow"} and agents:
+            rules_started = True
+            if value.startswith("/"):
+                for agent in agents:
+                    groups[agent].append((field == "allow", value))
+
+    def normalized(value):
+        def escape(match):
+            octet = int(match[0][1:], 16)
+            char = chr(octet)
+            if char in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~":
+                return char
+            return match[0].upper()
+        value = quote(value, safe="/%!*'$&+,;=:@?[]~")
+        return re.sub(r"%[0-9a-fA-F]{2}", escape, value)
+
+    parts = urlsplit(url)
+    path = normalized((parts.path or "/") + ("?" + parts.query if parts.query else ""))
+    best = (0, True)
+    for allowed, value in groups.get(AGENT.lower(), groups.get("*", [])):
+        ending = value.endswith("$")
+        pattern = normalized(value[:-1] if ending else value)
+        parts = pattern.split("*")
+        if not path.startswith(parts[0]):
+            continue
+        cursor = len(parts[0])
+        exact = True
+        for part in parts[1:-1]:
+            match = path.find(part, cursor)
+            if match < 0:
+                exact = False
+                break
+            cursor = match + len(part)
+        if len(parts) == 1:
+            matches = not ending or path == pattern
+        elif ending:
+            matches = path.endswith(parts[-1]) and len(path) - len(parts[-1]) >= cursor
+        else:
+            matches = path.find(parts[-1], cursor) >= 0
+        if exact and matches:
+            size = len(re.sub(r"%[A-F0-9]{2}", "x", pattern))
+            best = max(best, (size, allowed))
+    return best[1]
+
+
 def verificar_robots(url):
     parts = urlsplit(url)
     robots = f"{parts.scheme}://{parts.netloc}/robots.txt"
@@ -71,7 +128,5 @@ def verificar_robots(url):
         return
     if status != 200:
         raise ValueError(f"robots.txt indisponível (HTTP {status}).")
-    parser = RobotFileParser()
-    parser.parse(body.decode("utf-8-sig", errors="replace").splitlines())
-    if not parser.can_fetch(AGENT, url):
+    if not robots_permite(body.decode("utf-8-sig", errors="replace"), url):
         raise ValueError("Página recusada pelo robots.txt.")
