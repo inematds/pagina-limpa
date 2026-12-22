@@ -10,6 +10,8 @@ Você usa o Página Limpa para dar à sua IA o texto principal de páginas públ
 
 [Guia e Roadmap](https://inematds.github.io/pagina-limpa/guia/) · [Construir do zero](PLAYBOOK.md) · [Kit](pagina_limpa/)
 
+🎬 Vídeo (50 s): [Cole a lista de links](https://www.youtube.com/watch?v=hYpzkE3NfAY)
+
 As três visões estão disponíveis. O guia traz o Roadmap, o playbook ensina a construção e o kit inclui código e testes.
 
 > Leia o README do Página Limpa. Explique o que vai instalar e espere minha aprovação. Depois rode os testes, leia a URL pública que eu informar e mostre o título, o trecho principal e o link de origem. Use o modo local.

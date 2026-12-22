@@ -10,6 +10,8 @@ Use Página Limpa to give your AI the main text from public web pages. The reade
 
 [Guide and Roadmap](https://inematds.github.io/pagina-limpa/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Kit](pagina_limpa/)
 
+🎬 Video (50 s, in Portuguese): [Paste the list of links](https://www.youtube.com/watch?v=hYpzkE3NfAY)
+
 The guide includes the roadmap, the playbook walks you through building the tool, and the kit includes the code and tests.
 
 > Read the Página Limpa README. Explain what you’ll install and wait for my approval. Then run the tests, read the public URL I give you, and show me the title, the main excerpt, and the source link. Use local mode.
