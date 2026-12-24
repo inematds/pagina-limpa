@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "_xf-v-PMKQY",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Página Limpa: dê à sua IA só o texto principal da web, da URL ao texto com a fonte",
+   "data": "2026-12-24",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
    "id": "hYpzkE3NfAY",
    "tipo": "short",
    "formato": "9:16",
