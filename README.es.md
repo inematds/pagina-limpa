@@ -16,6 +16,27 @@ Las tres perspectivas están disponibles. La guía presenta la hoja de ruta, el 
 
 > Lee el README de Página Limpa. Explica qué vas a instalar y espera mi aprobación. Luego ejecuta las pruebas, lee la URL pública que te indique y muestra el título, el fragmento principal y el enlace a la fuente. Usa el modo local.
 
+## Qué incluye el kit
+
+Este kit te ayuda a darle a tu IA el texto principal de páginas públicas, con el enlace a la fuente, sin gastar contexto en menús y avisos de cookies. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Limpiador de página](pagina_limpa/__init__.py)**: quita menús, pies de página y avisos de cookies y devuelve el texto en Markdown, un formato que conserva títulos y enlaces.
+- **[Ficha de cada página](pagina_limpa/__init__.py)**: reúne la dirección, el texto y los enlaces de la página, además del título, el autor y la fecha cuando el sitio los indica.
+- **[Lector de una página o de una lista](pagina_limpa/__main__.py)**: lee una dirección o varias seguidas y te avisa cuál falló, sin detener el resto de la lista.
+- **[Conexión con tu agente](pagina_limpa/mcp.py)**: permite que el agente de IA use la lectura mientras investiga, mediante MCP, un protocolo que conecta herramientas con la IA.
+- **[Verificador de acceso](pagina_limpa/rede.py)**: consulta las reglas del sitio para robots antes de leer, rechaza direcciones de red privada e indica el motivo.
+- **[Motor externo opcional](pagina_limpa/firecrawl.py)**: envía la dirección a Firecrawl, un servicio externo con clave propia, solo cuando eliges ese modo.
+
+**Qué más incluye**
+
+- **[Playbook de construcción](PLAYBOOK.es.md)**: te enseña a armar el lector desde una carpeta vacía, con una instrucción lista para la IA y soluciones para errores comunes.
+- **[Lista de ejemplo](exemplos.txt)**: trae dos direcciones públicas para que pruebes el modo por lotes y luego las cambies por las tuyas.
+- **[Medidor de tamaño y tiempo](bancada/medir.py)**: compara el tamaño de la página antes y después de la limpieza, registra el tiempo y busca una frase esperada.
+- **[Informe de la medición (en portugués)](bancada/RELATORIO.md)**: muestra las cifras de 15 páginas probadas el 20/12/2026, con los límites de la prueba. Vale solo para esas páginas.
+- **[Pruebas automáticas](tests/test_kit.py)**: verifican la limpieza, las reglas del sitio, los resultados guardados y la conexión con el agente usando páginas ficticias.
+
 ---
 
 ## Instalación técnica

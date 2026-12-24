@@ -16,6 +16,27 @@ As três visões estão disponíveis. O guia traz o Roadmap, o playbook ensina a
 
 > Leia o README do Página Limpa. Explique o que vai instalar e espere minha aprovação. Depois rode os testes, leia a URL pública que eu informar e mostre o título, o trecho principal e o link de origem. Use o modo local.
 
+## O que vem no kit
+
+Este kit serve para entregar à sua IA o texto principal de páginas públicas, com o link de origem, sem gastar contexto com menus e avisos de cookies. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Limpador de página](pagina_limpa/__init__.py)**: tira menus, rodapés e avisos de cookies e devolve o texto em Markdown, formato que guarda títulos e links.
+- **[Ficha de cada página](pagina_limpa/__init__.py)**: reúne endereço, texto e links da página, mais título, autor e data quando o site informa.
+- **[Leitor de uma página ou de uma lista](pagina_limpa/__main__.py)**: lê um endereço ou vários em sequência e avisa qual deles falhou, sem parar o resto da lista.
+- **[Conexão com o seu agente](pagina_limpa/mcp.py)**: deixa o agente de IA chamar a leitura durante a pesquisa, por MCP, um protocolo que liga ferramentas à IA.
+- **[Verificador de acesso](pagina_limpa/rede.py)**: confere as regras do site para robôs antes de ler, recusa endereços de rede privada e informa o motivo.
+- **[Motor externo opcional](pagina_limpa/firecrawl.py)**: envia o endereço ao Firecrawl, um serviço externo com chave própria, só quando você escolhe esse modo.
+
+**O que vem junto**
+
+- **[Playbook de construção](PLAYBOOK.md)**: ensina a montar o leitor desde a pasta vazia, com um pedido pronto para a IA e saídas para erros comuns.
+- **[Lista de exemplo](exemplos.txt)**: traz dois endereços públicos para você testar a leitura em lista e depois trocar pelos seus.
+- **[Medidor de tamanho e tempo](bancada/medir.py)**: compara o tamanho da página antes e depois da limpeza, marca o tempo e procura uma frase esperada.
+- **[Relatório da medição](bancada/RELATORIO.md)**: mostra os números de 15 páginas testadas em 20/12/2026, com os limites do teste. Vale só para essas páginas.
+- **[Testes automáticos](tests/test_kit.py)**: conferem limpeza, regras do site, resultados guardados e conexão com o agente usando páginas inventadas.
+
 ---
 
 ## Instalação técnica

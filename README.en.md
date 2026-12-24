@@ -16,6 +16,27 @@ The guide includes the roadmap, the playbook walks you through building the tool
 
 > Read the Página Limpa README. Explain what you’ll install and wait for my approval. Then run the tests, read the public URL I give you, and show me the title, the main excerpt, and the source link. Use local mode.
 
+## What’s in the kit
+
+This kit helps you give your AI the main text from public web pages, with the source link, without wasting context on menus and cookie notices. Here’s what you get:
+
+**The main parts**
+
+- **[Page cleaner](pagina_limpa/__init__.py)**: removes menus, footers, and cookie notices and returns the text in Markdown, a format that keeps headings and links.
+- **[Record for each page](pagina_limpa/__init__.py)**: gathers the page's URL, text, and links, plus the title, author, and date when the site provides them.
+- **[Reader for one page or a list](pagina_limpa/__main__.py)**: reads one URL or several in a row and tells you which one failed, without stopping the rest of the list.
+- **[Connection to your agent](pagina_limpa/mcp.py)**: lets the AI agent call the reader while researching, through MCP, a protocol that connects tools to AI.
+- **[Access checker](pagina_limpa/rede.py)**: checks the site's rules for bots before reading, refuses private network addresses, and tells you why.
+- **[Optional external engine](pagina_limpa/firecrawl.py)**: sends the URL to Firecrawl, an external service with its own key, only when you choose that mode.
+
+**What's included**
+
+- **[Build playbook](PLAYBOOK.en.md)**: teaches you to build the reader from an empty folder, with a ready-made prompt for the AI and fixes for common errors.
+- **[Sample list](exemplos.txt)**: includes two public URLs so you can test batch mode and then swap in your own.
+- **[Size and time meter](bancada/medir.py)**: compares the page size before and after cleanup, records the time, and looks for an expected sentence.
+- **[Measurement report (in Portuguese)](bancada/RELATORIO.md)**: shows the numbers for 15 pages tested on 12/20/2026, with the limits of the test. It applies only to those pages.
+- **[Automated tests](tests/test_kit.py)**: check cleanup, site rules, saved results, and the agent connection using made-up pages.
+
 ---
 
 ## Installation
