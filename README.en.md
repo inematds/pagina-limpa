@@ -16,6 +16,14 @@ The guide includes the roadmap, the playbook walks you through building the tool
 
 > Read the Página Limpa README. Explain what you’ll install and wait for my approval. Then run the tests, read the public URL I give you, and show me the title, the main excerpt, and the source link. Use local mode.
 
+## How much it costs
+
+The guide and the kit are free, and reading pages on your computer has no usage fees. To use it with an AI agent, you need access to one, and reading counts against your plan's limit. Firecrawl is optional and uses credits: check the pricing on the official site.
+
+- **🧠 AI:** Your agent installs the kit, runs the reader, and uses the text in its research. This counts against your plan's limit. The kit also works without an agent.
+- **⚙️ Software, no AI:** It fetches the page, checks the site's rules, removes menus and footers, and delivers the text. It runs on your computer, without using any AI.
+- **🔌 External service:** Firecrawl, only if you choose that mode. It requires your own key and uses credits from your account. Check the pricing on the official site.
+
 ## What’s in the kit
 
 This kit helps you give your AI the main text from public web pages, with the source link, without wasting context on menus and cookie notices. Here’s what you get:

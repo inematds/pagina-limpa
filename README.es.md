@@ -16,6 +16,14 @@ Las tres perspectivas están disponibles. La guía presenta la hoja de ruta, el 
 
 > Lee el README de Página Limpa. Explica qué vas a instalar y espera mi aprobación. Luego ejecuta las pruebas, lee la URL pública que te indique y muestra el título, el fragmento principal y el enlace a la fuente. Usa el modo local.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y leer páginas en tu computadora no tiene cobro por uso. Para usarlo con un agente de IA, necesitas tener acceso a uno, y la lectura gasta el límite de tu plan. Firecrawl es opcional y consume créditos: consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Tu agente instala el kit, ejecuta la lectura y usa el texto en la investigación. Eso gasta el límite de tu plan. Sin agente, el kit también funciona.
+- **⚙️ Programa, sin IA:** Busca la página, revisa las reglas del sitio, quita menús y pies de página y entrega el texto. Se ejecuta en tu computadora, sin gastar IA.
+- **🔌 Servicio externo:** Firecrawl, solo si eliges ese modo. Requiere una clave propia y consume créditos de tu cuenta. Consulta el precio en el sitio oficial.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a darle a tu IA el texto principal de páginas públicas, con el enlace a la fuente, sin gastar contexto en menús y avisos de cookies. Para eso, recibes lo siguiente:
